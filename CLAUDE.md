@@ -7,7 +7,7 @@ How the mystery game looks, for any app: web, desktop or mobile. The rules of th
 ## Agnostic
 
 - Name no framework, component library or platform: no React, no CSS classes, no Tauri or Capacitor.
-- A screen is complete only when someone could build it from `screen.md` and its picture, in any technology.
+- A screen is complete only when someone could build it from its description and its pictures, in any technology.
 - No game rules here. Describe what a person sees and does, not how the game decides.
 - Use the prototype's words, exactly as in its [vocabulary.md](https://github.com/RegularNormalDev/mystery-game-prototype/blob/main/vocabulary.md): Global Item Set, Player Set, Final Answer Set. To check a rule, read the prototype in a temporary clone.
 
@@ -24,7 +24,15 @@ How the mystery game looks, for any app: web, desktop or mobile. The rules of th
 
 - `screens/<name>/screen.md`: the purpose, what is shown, the states, the actions, what changes on a wide screen, and the link to the canvas.
 - `screens/<name>/canvas/`: every file of the canvas, as it is on claude.ai.
-- `screens/<name>/small.png` and `wide.png`: exported from the canvas.
+- `screens/<name>/small.png` and `wide.png`: the screen at a glance, exported from the canvas.
+- A big screen, such as `match`, is split. `screen.md` keeps the purpose, the links and what is true everywhere, and beside it are:
+  - `parts/`: how each piece looks and what it does.
+  - `moments/`: what the person sees and can do, step by step. A moment says only what changes in the parts, and links to them.
+  - `sizes.md`: large games, short phones and the wide screen. `future.md`: ideas, not to build.
+  - `pictures/`: one PNG for each picture of the canvas, with the same name.
+- A small screen stays in one `screen.md`. Split it only when it is hard to find things in it.
+- Each fact is written in one file only; the others link to it.
+- Never add folders inside `canvas/`: it must match claude.ai.
 - `tokens.json`: plain values under `color`, `font`, `space`, `radius` and `motion`, each with a name that says its use, such as `color.text`, not `color.darkBlue`.
 - `assets/`: only art, icons and fonts that may be published, each with its source and licence in `assets/README.md`. This repository is public.
 
@@ -33,7 +41,7 @@ How the mystery game looks, for any app: web, desktop or mobile. The rules of th
 1. Write `screen.md` first, short, and let the user agree with it.
 2. Draw it with `/design`, one canvas per screen. Revise that canvas; do not start another one.
 3. Give the user the link and wait. They comment and edit in the browser.
-4. When they approve, read the canvas again, because they may have changed it. Save its files here, update `screen.md` and `tokens.json`, and ask the user for the exported PNG files if you cannot make them.
+4. When they approve, read the canvas again, because they may have changed it. Save its files here, update the description, `tokens.json` and the pictures, and ask the user for the exported PNG files if you cannot make them.
 5. Open a pull request into `develop`.
 
 The canvas is where a screen is drawn, and this repository is what the apps follow. When they differ, the last version merged here wins.
