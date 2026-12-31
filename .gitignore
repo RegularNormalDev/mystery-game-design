@@ -1,0 +1,7 @@
+.env
+.DS_Store
+Thumbs.db
+
+# Personal Claude Code files
+.claude/settings.local.json
+.claude/worktrees/

@@ -1,0 +1,5 @@
+# The sandbox shares this folder with Windows.
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.woff2 binary
