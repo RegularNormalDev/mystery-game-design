@@ -1,0 +1,69 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-31T23:51:30Z"
+ },
+ "title": "Mystery game: match ideas",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Future-art-icon.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Future 1: icon on the item, bigger when picked"
+  },
+  "Future-art-full.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Future 2: full art, the items scroll"
+  },
+  "Future-map.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Future 3: a map to walk on, drag to change",
+   "is_interactive": true
+  },
+  "Future-map-target.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Future 4: a target to walk toward",
+   "is_interactive": true
+  },
+  "Future-map-spots.dc.html": {
+   "x": 1880,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Future 5: choose a numbered spot",
+   "is_interactive": true
+  }
+ },
+ "order": [
+  "Future-art-icon.dc.html",
+  "Future-art-full.dc.html",
+  "Future-map.dc.html",
+  "Future-map-target.dc.html",
+  "Future-map-spots.dc.html"
+ ],
+ "notes": {
+  "row1": {
+   "x": 0,
+   "y": -240,
+   "text": "Ideas, not to build: art on items, and a map",
+   "kind": "title1",
+   "maxW": 2270
+  }
+ },
+ "designSystems": []
+}

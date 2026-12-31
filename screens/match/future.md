@@ -2,6 +2,8 @@
 
 **Ideas to compare, not something to build.** Today an item is only a number, and there is no map. The drawings are samples.
 
+**Canvas:** [Mystery game: match ideas](https://claude.ai/artifact/LiyFMBeRccN8L9oEEUUoD1), private to its owner. The same files are in [`ideas-canvas/`](ideas-canvas/).
+
 ## Art on items
 
 In both, "yours" and the player who showed an item are a small label on the corner of the tile.
