@@ -28,11 +28,12 @@ How the mystery game looks, for any app: web, desktop or mobile. The rules of th
 - A big screen, such as `match`, is split. `screen.md` keeps the purpose, the links and what is true everywhere, and beside it are:
   - `parts/`: how each piece looks and what it does.
   - `moments/`: what the person sees and can do, step by step. A moment says only what changes in the parts, and links to them.
-  - `sizes.md`: large games, short phones and the wide screen. `future.md`: ideas, not to build.
+  - `sizes.md`: large games, short phones and the wide screen.
   - `pictures/`: one PNG for each picture of the canvas, with the same name.
 - A small screen stays in one `screen.md`. Split it only when it is hard to find things in it.
 - Each fact is written in one file only; the others link to it.
 - Never add folders inside `canvas/`: it must match claude.ai.
+- **Ideas and demos,** such as art or a map, are never in `develop` or `main`: the apps would build them. Each has its own `feature/<name>` branch, with no pull request until the user wants to build it. Each also has its own canvas: never draw an idea on the canvas of a real screen.
 - `tokens.json`: plain values under `color`, `font`, `space`, `radius` and `motion`, each with a name that says its use, such as `color.text`, not `color.darkBlue`.
 - `assets/`: only art, icons and fonts that may be published, each with its source and licence in `assets/README.md`. This repository is public.
 
