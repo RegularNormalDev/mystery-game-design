@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>You won</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:#1D4ED8}a:hover{color:#1A1C1F}
+button:focus-visible{outline:3px solid #1A1C1F;outline-offset:2px}
+</style>
+</helmet>
+<div style="position: relative; box-sizing: border-box; width: 390px; height: 844px; overflow: hidden; display: flex; flex-direction: column; font-family: system-ui, sans-serif; font-size: 16px; line-height: 1.4; color: #1A1C1F; background: #F4F5F6">
+<div style="flex: 1 1 0; min-height: 0; box-sizing: border-box; padding: 16px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 4px; padding-top: 16px"><h1 style="margin: 0; font-size: 32px">You won</h1><p style="margin: 0">Your Final Answer is correct.</p></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><h2 style="margin: 0; font-size: 13px; font-weight: 650; color: #50555C">Final Answer Set</h2><div style="display: flex; gap: 8px"><div style="box-sizing: border-box; width: 88px; height: 88px; display: flex; align-items: center; justify-content: center; border: 3px solid #1A1C1F; border-radius: 10px; background: #FFFFFF; font-size: 32px; font-weight: 650">1</div><div style="box-sizing: border-box; width: 88px; height: 88px; display: flex; align-items: center; justify-content: center; border: 3px solid #1A1C1F; border-radius: 10px; background: #FFFFFF; font-size: 32px; font-weight: 650">8</div><div style="box-sizing: border-box; width: 88px; height: 88px; display: flex; align-items: center; justify-content: center; border: 3px solid #1A1C1F; border-radius: 10px; background: #FFFFFF; font-size: 32px; font-weight: 650">9</div></div></div>
+<div aria-label="Players" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px">
+<div style="box-sizing: border-box; min-width: 0; padding: 7px; border: 2px solid #1A1C1F; border-radius: 10px; background: #FFFFFF"><div style="display: flex; gap: 4px; font-weight: 650; color: #1A1C1F"><span>1</span><span style="min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 650">You</span></div><div style="font-size: 13px; color: #1A1C1F; font-weight: 650">Winner</div></div>
+<div style="box-sizing: border-box; min-width: 0; padding: 8px; border: 1px solid #CDD1D6; border-radius: 10px; background: #FFFFFF"><div style="display: flex; gap: 4px; font-weight: 650; color: #1A1C1F"><span>2</span><span style="min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 400">Bot</span></div><div style="font-size: 13px; color: #50555C; font-weight: 400">Active</div></div>
+<div style="box-sizing: border-box; min-width: 0; padding: 8px; border: 1px solid #CDD1D6; border-radius: 10px; background: #FFFFFF"><div style="display: flex; gap: 4px; font-weight: 650; color: #1A1C1F"><span>3</span><span style="min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 400">Bot</span></div><div style="font-size: 13px; color: #50555C; font-weight: 400">Active</div></div>
+<div style="box-sizing: border-box; min-width: 0; padding: 8px; border: 1px solid #CDD1D6; border-radius: 10px; background: #FFFFFF"><div style="display: flex; gap: 4px; font-weight: 650; color: #1A1C1F"><span>4</span><span style="min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 400">Bot</span></div><div style="font-size: 13px; color: #50555C; font-weight: 400">Active</div></div>
+</div>
+<section style="padding: 0 16px 16px; border: 1px solid #CDD1D6; border-radius: 16px; background: #FFFFFF"><div style="display: flex; align-items: center; justify-content: space-between; min-height: 48px"><h2 style="margin: 0; font-size: 13px; font-weight: 650; color: #50555C">Latest turn</h2><button type="button" style="min-height: 48px; padding: 0 0 0 16px; border: 0; background: none; color: #1D4ED8; font: inherit; font-weight: 650">All turns</button></div><div style="font-weight: 650">You give the Final Answer 1 · 8 · 9</div><div style="display: grid; grid-template-columns: minmax(0, 1fr); column-gap: 16px; color: #50555C"><div style="color: #50555C">Correct</div></div></section>
+</div>
+<div style="box-sizing: border-box; min-height: 168px; margin-top: auto; padding: 16px; display: flex; flex-direction: column; justify-content: flex-end; gap: 8px; border-top: 1px solid #CDD1D6; background: #FFFFFF">
+<div style="display: flex; gap: 8px">
+<button type="button" style="flex: 1 1 0; min-height: 48px; padding: 0 16px; border-radius: 10px; font: inherit; font-weight: 650; background: #1D4ED8; color: #FFFFFF; border: 2px solid #1D4ED8">Play again</button>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

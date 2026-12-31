@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Welcome</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:#1D4ED8}a:hover{color:#1A1C1F}
+button:focus-visible{outline:3px solid #1A1C1F;outline-offset:2px}
+</style>
+</helmet>
+<div style="position: relative; box-sizing: border-box; width: 390px; height: 844px; overflow: hidden; display: flex; flex-direction: column; font-family: system-ui, sans-serif; font-size: 16px; line-height: 1.4; color: #1A1C1F; background: #F4F5F6">
+<div style="flex: 1 1 0; min-height: 0; box-sizing: border-box; padding: 16px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 16px; padding-top: 32px"><h1 style="margin: 0; font-size: 32px">Find the 3 hidden items</h1><p style="margin: 0">The Global Item Set has 10 items. 3 of them form the Final Answer Set, which nobody holds.</p><p style="margin: 0"><strong>Guess</strong> to make the other players show you what they hold.</p><p style="margin: 0"><strong>3 items are left over.</strong> They form the Remaining Item Set, and nobody can show them.</p><p style="margin: 0"><strong>Give your Final Answer</strong> when you are sure. You can do it once. Correct, and you win. Incorrect, and you are eliminated.</p></div>
+</div>
+<div style="box-sizing: border-box; min-height: 168px; margin-top: auto; padding: 16px; display: flex; flex-direction: column; justify-content: flex-end; gap: 8px; border-top: 1px solid #CDD1D6; background: #FFFFFF">
+<p style="margin: 0; color: #50555C">You are Player 1 of 4.</p><div style="display: flex; gap: 8px">
+<button type="button" style="flex: 1 1 0; min-height: 48px; padding: 0 16px; border-radius: 10px; font: inherit; font-weight: 650; background: #1D4ED8; color: #FFFFFF; border: 2px solid #1D4ED8">Start</button>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

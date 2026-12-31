@@ -2,7 +2,7 @@
 
 How the mystery game looks, for any app. It names no framework, as the [prototype](https://github.com/RegularNormalDev/mystery-game-prototype) names no language: the prototype says how the game works, and this repository says how it looks.
 
-**Nothing is drawn yet.** The match screen comes first.
+**Drawn so far:** the [match screen](screens/match/screen.md).
 
 | Path | What it is |
 |---|---|
