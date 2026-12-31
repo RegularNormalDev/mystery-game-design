@@ -1,0 +1,168 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-31T22:38:59Z"
+ },
+ "title": "Mystery game: map screen",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Try it: your turn, nothing picked",
+   "is_interactive": true
+  },
+  "Spot-picked.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Spot picked, by touching its place"
+  },
+  "Square-picked.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Near view: one exact square"
+  },
+  "Obstacle.dc.html": {
+   "x": 0,
+   "y": 1244,
+   "w": 390,
+   "h": 844,
+   "title": "A dragon stopped the walk"
+  },
+  "Tool-found.dc.html": {
+   "x": 470,
+   "y": 1244,
+   "w": 390,
+   "h": 844,
+   "title": "A tool found"
+  },
+  "With-light.dc.html": {
+   "x": 940,
+   "y": 1244,
+   "w": 390,
+   "h": 844,
+   "title": "With the light: dragons seen in time"
+  },
+  "With-glass.dc.html": {
+   "x": 1410,
+   "y": 1244,
+   "w": 390,
+   "h": 844,
+   "title": "With the magnifying glass: walk, or check a place"
+  },
+  "Check-place.dc.html": {
+   "x": 1880,
+   "y": 1244,
+   "w": 390,
+   "h": 844,
+   "title": "With the magnifying glass: a far place checked"
+  },
+  "At-spot.dc.html": {
+   "x": 2350,
+   "y": 1244,
+   "w": 390,
+   "h": 844,
+   "title": "At a spot"
+  },
+  "Loading.dc.html": {
+   "x": 0,
+   "y": 2488,
+   "w": 390,
+   "h": 844,
+   "title": "Loading"
+  },
+  "Waiting.dc.html": {
+   "x": 470,
+   "y": 2488,
+   "w": 390,
+   "h": 844,
+   "title": "Waiting for others"
+  },
+  "Time-running-out.dc.html": {
+   "x": 940,
+   "y": 2488,
+   "w": 390,
+   "h": 844,
+   "title": "Time running out"
+  },
+  "Reconnecting.dc.html": {
+   "x": 1410,
+   "y": 2488,
+   "w": 390,
+   "h": 844,
+   "title": "Reconnecting"
+  },
+  "Wide-spot-picked.dc.html": {
+   "x": 0,
+   "y": 3732,
+   "w": 1280,
+   "h": 800,
+   "title": "Wide: spot picked"
+  },
+  "Wide-check-place.dc.html": {
+   "x": 1360,
+   "y": 3732,
+   "w": 1280,
+   "h": 800,
+   "title": "Wide: a far place checked"
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "Spot-picked.dc.html",
+  "Square-picked.dc.html",
+  "Obstacle.dc.html",
+  "Tool-found.dc.html",
+  "With-light.dc.html",
+  "With-glass.dc.html",
+  "Check-place.dc.html",
+  "At-spot.dc.html",
+  "Loading.dc.html",
+  "Waiting.dc.html",
+  "Time-running-out.dc.html",
+  "Reconnecting.dc.html",
+  "Wide-spot-picked.dc.html",
+  "Wide-check-place.dc.html"
+ ],
+ "notes": {
+  "row1": {
+   "x": 0,
+   "y": -240,
+   "text": "Choose where to go",
+   "kind": "title1",
+   "maxW": 1330
+  },
+  "row2": {
+   "x": 0,
+   "y": 1004,
+   "text": "In the dark",
+   "kind": "title1",
+   "maxW": 2740
+  },
+  "row3": {
+   "x": 0,
+   "y": 2248,
+   "text": "Start, time and problems",
+   "kind": "title1",
+   "maxW": 1800
+  },
+  "row4": {
+   "x": 0,
+   "y": 3492,
+   "text": "Wide screen",
+   "kind": "title1",
+   "maxW": 2640
+  }
+ },
+ "designSystems": []
+}
