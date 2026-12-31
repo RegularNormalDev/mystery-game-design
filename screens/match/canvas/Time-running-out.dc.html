@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Time running out</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:#1D4ED8}a:hover{color:#1A1C1F}
+button:focus-visible{outline:3px solid #1A1C1F;outline-offset:2px}
+</style>
+</helmet>
+<div style="position: relative; box-sizing: border-box; width: 390px; height: 844px; overflow: hidden; display: flex; flex-direction: column; font-family: system-ui, sans-serif; font-size: 16px; line-height: 1.4; color: #1A1C1F; background: #F4F5F6">
+<div style="flex: 1 1 0; min-height: 0; box-sizing: border-box; padding: 16px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 48px"><h1 style="margin: 0; font-size: 22px; font-weight: 650">Your turn</h1><div style="font-size: 32px; font-weight: 650; color: #B42318; white-space: nowrap">8 s left</div></div>
+<div aria-label="Players" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px">
+<div style="box-sizing: border-box; min-width: 0; padding: 7px; border: 2px solid #1A1C1F; border-radius: 10px; background: #FFFFFF"><div style="display: flex; gap: 4px; font-weight: 650; color: #1A1C1F"><span>1</span><span style="min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 650">You</span></div><div style="font-size: 13px; color: #1A1C1F; font-weight: 650">To act</div></div>
+<div style="box-sizing: border-box; min-width: 0; padding: 8px; border: 1px solid #CDD1D6; border-radius: 10px; background: #FFFFFF"><div style="display: flex; gap: 4px; font-weight: 650; color: #1A1C1F"><span>2</span><span style="min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 400">Bot</span></div><div style="font-size: 13px; color: #50555C; font-weight: 400">Active</div></div>
+<div style="box-sizing: border-box; min-width: 0; padding: 8px; border: 1px solid #CDD1D6; border-radius: 10px; background: #FFFFFF"><div style="display: flex; gap: 4px; font-weight: 650; color: #1A1C1F"><span>3</span><span style="min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 400">Bot</span></div><div style="font-size: 13px; color: #50555C; font-weight: 400">Active</div></div>
+<div style="box-sizing: border-box; min-width: 0; padding: 8px; border: 1px solid #CDD1D6; border-radius: 10px; background: #FFFFFF"><div style="display: flex; gap: 4px; font-weight: 650; color: #1A1C1F"><span>4</span><span style="min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 400">Bot</span></div><div style="font-size: 13px; color: #50555C; font-weight: 400">Active</div></div>
+</div>
+<section style="padding: 0 16px 16px; border: 1px solid #CDD1D6; border-radius: 16px; background: #FFFFFF"><div style="display: flex; align-items: center; justify-content: space-between; min-height: 48px"><h2 style="margin: 0; font-size: 13px; font-weight: 650; color: #50555C">Latest turn</h2><button type="button" style="min-height: 48px; padding: 0 0 0 16px; border: 0; background: none; color: #1D4ED8; font: inherit; font-weight: 650">All turns</button></div><div style="font-weight: 650">Player 4 guesses 1 · 2 · 10</div><div style="display: grid; grid-template-columns: minmax(0, 1fr); column-gap: 16px; color: #50555C"><div style="color: #50555C">You skip</div><div style="color: #50555C">Player 2 skips</div><div style="color: #1A1C1F">Player 3 shows an item</div></div></section>
+<section style="margin-top: auto; display: flex; flex-direction: column; gap: 8px"><h2 style="margin: 0; font-size: 13px; font-weight: 650; color: #50555C">Global Item Set</h2>
+<div style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); grid-auto-rows: 88px; gap: 8px">
+<button type="button" aria-label="Item 1" aria-pressed="false" style="position: relative; box-sizing: border-box; min-width: 0; padding: 4px 0; display: flex; flex-direction: column; align-items: center; justify-content: center; border: 1px solid #7D838B; border-radius: 10px; background: #FFFFFF; color: #1A1C1F; font: inherit"><span style="font-size: 22px; font-weight: 650">1</span></button>
+<button type="button" aria-label="Item 2" aria-pressed="false" style="position: relative; box-sizing: border-box; min-width: 0; padding: 4px 0; display: flex; flex-direction: column; align-items: center; justify-content: center; border: 1px solid #7D838B; border-radius: 10px; background: #FFFFFF; color: #1A1C1F; font: inherit"><span style="font-size: 22px; font-weight: 650">2</span></button>
+<button type="button" aria-label="Item 3, yours" aria-pressed="false" style="position: relative; box-sizing: border-box; min-width: 0; padding: 4px 0; display: flex; flex-direction: column; align-items: center; justify-content: center; border: 1px solid #7D838B; border-radius: 10px; background: #E6E8EB; color: #1A1C1F; font: inherit"><span style="font-size: 22px; font-weight: 650">3</span><span style="font-size: 13px">Yours</span></button>
+<button type="button" aria-label="Item 4" aria-pressed="true" style="position: relative; box-sizing: border-box; min-width: 0; padding: 4px 0; display: flex; flex-direction: column; align-items: center; justify-content: center; border: 3px solid #1D4ED8; border-radius: 10px; background: #E4ECFD; color: #1A1C1F; font: inherit"><span style="font-size: 22px; font-weight: 650">4</span><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" style="position: absolute; top: 4px; right: 4px"><path d="M3 8.5l3.2 3.2L13 5" fill="none" stroke="#1D4ED8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+<button type="button" aria-label="Item 5" aria-pressed="false" style="position: relative; box-sizing: border-box; min-width: 0; padding: 4px 0; display: flex; flex-direction: column; align-items: center; justify-content: center; border: 1px solid #7D838B; border-radius: 10px; background: #FFFFFF; color: #1A1C1F; font: inherit"><span style="font-size: 22px; font-weight: 650">5</span></button>
+<button type="button" aria-label="Item 6, shown to you by Player 4" aria-pressed="false" style="position: relative; box-sizing: border-box; min-width: 0; padding: 4px 0; display: flex; flex-direction: column; align-items: center; justify-content: center; border: 2px dashed #7D838B; border-radius: 10px; background: #FFFFFF; color: #1A1C1F; font: inherit"><span style="font-size: 22px; font-weight: 650">6</span><span style="font-size: 13px">P4</span></button>
+<button type="button" aria-label="Item 7" aria-pressed="false" style="position: relative; box-sizing: border-box; min-width: 0; padding: 4px 0; display: flex; flex-direction: column; align-items: center; justify-content: center; border: 1px solid #7D838B; border-radius: 10px; background: #FFFFFF; color: #1A1C1F; font: inherit"><span style="font-size: 22px; font-weight: 650">7</span></button>
+<button type="button" aria-label="Item 8" aria-pressed="true" style="position: relative; box-sizing: border-box; min-width: 0; padding: 4px 0; display: flex; flex-direction: column; align-items: center; justify-content: center; border: 3px solid #1D4ED8; border-radius: 10px; background: #E4ECFD; color: #1A1C1F; font: inherit"><span style="font-size: 22px; font-weight: 650">8</span><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" style="position: absolute; top: 4px; right: 4px"><path d="M3 8.5l3.2 3.2L13 5" fill="none" stroke="#1D4ED8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+<button type="button" aria-label="Item 9" aria-pressed="false" style="position: relative; box-sizing: border-box; min-width: 0; padding: 4px 0; display: flex; flex-direction: column; align-items: center; justify-content: center; border: 1px solid #7D838B; border-radius: 10px; background: #FFFFFF; color: #1A1C1F; font: inherit"><span style="font-size: 22px; font-weight: 650">9</span></button>
+<button type="button" aria-label="Item 10" aria-pressed="false" style="position: relative; box-sizing: border-box; min-width: 0; padding: 4px 0; display: flex; flex-direction: column; align-items: center; justify-content: center; border: 1px solid #7D838B; border-radius: 10px; background: #FFFFFF; color: #1A1C1F; font: inherit"><span style="font-size: 22px; font-weight: 650">10</span></button>
+</div>
+</section>
+</div>
+<div style="box-sizing: border-box; min-height: 168px; margin-top: auto; padding: 16px; display: flex; flex-direction: column; justify-content: flex-end; gap: 8px; border-top: 1px solid #CDD1D6; background: #FFFFFF">
+<div style="display: flex; align-items: baseline; justify-content: space-between; gap: 16px; min-height: 31px"><span style="font-size: 22px; font-weight: 650">4 · 8</span><span style="color: #50555C">2 of 3</span></div>
+<div style="display: flex; gap: 8px">
+<button type="button" disabled style="flex: 1 1 0; min-height: 48px; padding: 0 16px; border-radius: 10px; font: inherit; font-weight: 650; background: #E6E8EB; color: #50555C; border: 2px solid #E6E8EB">Guess</button>
+<button type="button" disabled style="flex: 1 1 0; min-height: 48px; padding: 0 16px; border-radius: 10px; font: inherit; font-weight: 650; background: #E6E8EB; color: #50555C; border: 2px solid #E6E8EB">Final Answer</button>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

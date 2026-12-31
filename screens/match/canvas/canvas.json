@@ -1,0 +1,257 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-31T02:20:32Z"
+ },
+ "title": "Mystery game: match screen",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Your turn, nothing picked"
+  },
+  "Your-turn-ready.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Your turn, ready"
+  },
+  "Confirm-final-answer.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Confirming a Final Answer"
+  },
+  "Respond-show.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Responding, with an item to show"
+  },
+  "Respond-skip.dc.html": {
+   "x": 1880,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Responding, with nothing to show"
+  },
+  "Waiting.dc.html": {
+   "x": 0,
+   "y": 1244,
+   "w": 390,
+   "h": 844,
+   "title": "Waiting for others"
+  },
+  "Nobody-showed.dc.html": {
+   "x": 470,
+   "y": 1244,
+   "w": 390,
+   "h": 844,
+   "title": "Nobody showed an item"
+  },
+  "All-turns.dc.html": {
+   "x": 940,
+   "y": 1244,
+   "w": 390,
+   "h": 844,
+   "title": "All turns, open"
+  },
+  "Online-players.dc.html": {
+   "x": 1410,
+   "y": 1244,
+   "w": 390,
+   "h": 844,
+   "title": "People online, with names"
+  },
+  "Large-game.dc.html": {
+   "x": 1880,
+   "y": 1244,
+   "w": 390,
+   "h": 844,
+   "title": "Large game: 8 players, 40 items"
+  },
+  "Welcome.dc.html": {
+   "x": 0,
+   "y": 2488,
+   "w": 390,
+   "h": 844,
+   "title": "Welcome"
+  },
+  "Loading.dc.html": {
+   "x": 470,
+   "y": 2488,
+   "w": 390,
+   "h": 844,
+   "title": "Loading"
+  },
+  "Cannot-start.dc.html": {
+   "x": 940,
+   "y": 2488,
+   "w": 390,
+   "h": 844,
+   "title": "Cannot start"
+  },
+  "Time-running-out.dc.html": {
+   "x": 1410,
+   "y": 2488,
+   "w": 390,
+   "h": 844,
+   "title": "Time running out"
+  },
+  "Time-over-turn.dc.html": {
+   "x": 1880,
+   "y": 2488,
+   "w": 390,
+   "h": 844,
+   "title": "Time over, on your turn"
+  },
+  "Time-over-response.dc.html": {
+   "x": 2350,
+   "y": 2488,
+   "w": 390,
+   "h": 844,
+   "title": "Time over, when responding"
+  },
+  "Move-refused.dc.html": {
+   "x": 2820,
+   "y": 2488,
+   "w": 390,
+   "h": 844,
+   "title": "Move refused"
+  },
+  "Reconnecting.dc.html": {
+   "x": 3290,
+   "y": 2488,
+   "w": 390,
+   "h": 844,
+   "title": "Reconnecting"
+  },
+  "Eliminated.dc.html": {
+   "x": 0,
+   "y": 3732,
+   "w": 390,
+   "h": 844,
+   "title": "Eliminated"
+  },
+  "You-won.dc.html": {
+   "x": 470,
+   "y": 3732,
+   "w": 390,
+   "h": 844,
+   "title": "You won"
+  },
+  "Another-won.dc.html": {
+   "x": 940,
+   "y": 3732,
+   "w": 390,
+   "h": 844,
+   "title": "Another player won"
+  },
+  "Last-player-left.dc.html": {
+   "x": 1410,
+   "y": 3732,
+   "w": 390,
+   "h": 844,
+   "title": "Last player left"
+  },
+  "Wide-your-turn.dc.html": {
+   "x": 0,
+   "y": 4976,
+   "w": 1280,
+   "h": 800,
+   "title": "Wide: your turn, ready",
+   "expand": "fill"
+  },
+  "Wide-respond.dc.html": {
+   "x": 1360,
+   "y": 4976,
+   "w": 1280,
+   "h": 800,
+   "title": "Wide: responding",
+   "expand": "fill"
+  },
+  "Wide-you-won.dc.html": {
+   "x": 2720,
+   "y": 4976,
+   "w": 1280,
+   "h": 800,
+   "title": "Wide: you won",
+   "expand": "fill"
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "Your-turn-ready.dc.html",
+  "Confirm-final-answer.dc.html",
+  "Respond-show.dc.html",
+  "Respond-skip.dc.html",
+  "Waiting.dc.html",
+  "Nobody-showed.dc.html",
+  "All-turns.dc.html",
+  "Online-players.dc.html",
+  "Large-game.dc.html",
+  "Welcome.dc.html",
+  "Loading.dc.html",
+  "Cannot-start.dc.html",
+  "Time-running-out.dc.html",
+  "Time-over-turn.dc.html",
+  "Time-over-response.dc.html",
+  "Move-refused.dc.html",
+  "Reconnecting.dc.html",
+  "Eliminated.dc.html",
+  "You-won.dc.html",
+  "Another-won.dc.html",
+  "Last-player-left.dc.html",
+  "Wide-your-turn.dc.html",
+  "Wide-respond.dc.html",
+  "Wide-you-won.dc.html"
+ ],
+ "notes": {
+  "row1": {
+   "x": 0,
+   "y": -240,
+   "text": "Your move",
+   "kind": "title1",
+   "maxW": 2270
+  },
+  "row2": {
+   "x": 0,
+   "y": 1004,
+   "text": "Watching the others",
+   "kind": "title1",
+   "maxW": 2270
+  },
+  "row3": {
+   "x": 0,
+   "y": 2248,
+   "text": "Start, time and problems",
+   "kind": "title1",
+   "maxW": 3680
+  },
+  "row4": {
+   "x": 0,
+   "y": 3492,
+   "text": "How it ends",
+   "kind": "title1",
+   "maxW": 1800
+  },
+  "row5": {
+   "x": 0,
+   "y": 4736,
+   "text": "Wide screen",
+   "kind": "title1",
+   "maxW": 4000
+  }
+ },
+ "designSystems": []
+}
