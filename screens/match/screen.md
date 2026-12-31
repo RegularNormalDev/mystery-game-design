@@ -34,7 +34,6 @@ What the person sees and can do, step by step. Each one says only what changes i
 ## Other files
 
 - [Sizes](sizes.md): large games, short phones and the wide screen.
-- [Future](future.md): ideas for art and a map. Not to build.
 
 ## What stays hidden
 
