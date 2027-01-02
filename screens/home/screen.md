@@ -29,10 +29,10 @@ From top to bottom, on a small screen:
 
 ## Actions
 
-- **Play** is the main action. It opens New match, where the person chooses the settings of the match and starts.
+- **Play** is the main action. It opens [New match](../new-match/screen.md), where the person chooses the settings of the match and starts.
 - **How to play** and **Settings** are below it, quieter.
 
-New match and How to play are not drawn yet. Until New match exists, **Play** starts a match with the default settings. An app shows the **How to play** button, and the line of the message about it, only when that screen exists.
+How to play is not drawn yet. An app shows the **How to play** button, and the line of the message about it, only when that screen exists.
 
 ## Settings
 
