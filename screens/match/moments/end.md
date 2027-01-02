@@ -1,20 +1,22 @@
 # End
 
+When the match is over, **Play again** is the main action, and **Home** is beside it, quieter. **Home** goes to [Home](../../home/screen.md).
+
 ## Eliminated
 
-"Incorrect. You are eliminated", then the person can watch the rest of the match, or **Leave**.
+"Incorrect. You are eliminated", then the person can watch the rest of the match, or **Leave**, which goes to Home.
 
 <img src="../pictures/Eliminated.png" width="240" alt="Eliminated">
 
 ## You won
 
-"You won", the Final Answer Set and **Play again**.
+"You won" and the Final Answer Set.
 
 <img src="../pictures/You-won.png" width="240" alt="You won">
 
 ## Another player won
 
-"Player 3 won", the Final Answer Set and **Play again**.
+"Player 3 won" and the Final Answer Set.
 
 <img src="../pictures/Another-won.png" width="240" alt="Another player won">
 

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Home: settings</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:#1D4ED8}a:hover{color:#1A1C1F}
+button:focus-visible{outline:3px solid #1A1C1F;outline-offset:2px}
+</style>
+</helmet>
+<div style="position: relative; box-sizing: border-box; overflow: hidden; display: flex; font-family: system-ui, sans-serif; font-size: 16px; line-height: 1.4; color: #1A1C1F; background: #F4F5F6; width: 390px; height: 844px; flex-direction: column">
+<main style="flex: 1 1 0; min-height: 0; box-sizing: border-box; padding: 48px 16px 16px">
+<div style="position: relative; display: flex; flex-direction: column; gap: 16px">
+<h1 style="margin: 0; font-size: 32px">Mystery game</h1>
+<p style="margin: 0; font-weight: 650">Welcome. Find the hidden Final Answer Set before the other players do.</p>
+<p style="margin: 0; font-weight: 400">Play starts the complete game.</p>
+<p style="margin: 0; font-weight: 400">New to it? How to play explains each action, and lets you practice one at a time.</p>
+</div>
+</main>
+<div style="box-sizing: border-box; min-height: 152px; padding: 16px; display: flex; flex-direction: column; justify-content: flex-end; gap: 8px; border-top: 1px solid #CDD1D6; background: #FFFFFF">
+<button type="button" style="flex: none; min-height: 48px; padding: 0 16px; border-radius: 10px; font: inherit; font-weight: 650; background: #1D4ED8; color: #FFFFFF; border: 2px solid #1D4ED8">Play</button>
+<div style="display: flex; gap: 8px"><button type="button" style="flex: 1 1 0; min-height: 48px; padding: 0 16px; border-radius: 10px; font: inherit; font-weight: 650; background: #FFFFFF; color: #1A1C1F; border: 2px solid #7D838B">How to play</button><button type="button" style="flex: 1 1 0; min-height: 48px; padding: 0 16px; border-radius: 10px; font: inherit; font-weight: 650; background: #FFFFFF; color: #1A1C1F; border: 2px solid #7D838B">Settings</button></div>
+</div>
+<div style="position: absolute; inset: 0; display: flex; align-items: flex-end; background: #1A1C1F99"><div role="dialog" aria-modal="true" aria-label="Settings" style="box-sizing: border-box; width: 100%; border-radius: 16px 16px 0 0; padding: 16px; display: flex; flex-direction: column; gap: 16px; background: #FFFFFF">
+<h2 style="margin: 0; font-size: 22px">Settings</h2>
+<div style="display: flex; flex-direction: column; gap: 8px"><div><h3 style="margin: 0; font-size: 16px; font-weight: 650">Animation</h3><p style="margin: 0; color: #50555C">How fast text appears, here and in a match.</p></div>
+<div role="group" aria-label="Animation" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px">
+<button type="button" aria-pressed="false" style="position: relative; box-sizing: border-box; min-width: 0; height: 64px; padding: 0; border-radius: 10px; color: #1A1C1F; font: inherit; font-weight: 650; border: 1px solid #7D838B; background: #FFFFFF">Off</button>
+<button type="button" aria-pressed="false" style="position: relative; box-sizing: border-box; min-width: 0; height: 64px; padding: 0; border-radius: 10px; color: #1A1C1F; font: inherit; font-weight: 650; border: 1px solid #7D838B; background: #FFFFFF">Slow</button>
+<button type="button" aria-pressed="true" style="position: relative; box-sizing: border-box; min-width: 0; height: 64px; padding: 0; border-radius: 10px; color: #1A1C1F; font: inherit; font-weight: 650; border: 3px solid #1D4ED8; background: #E4ECFD">Normal<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" style="position: absolute; top: 4px; right: 4px"><path d="M3 8.5l3.5 3.5L13 5" fill="none" stroke="#1D4ED8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+<button type="button" aria-pressed="false" style="position: relative; box-sizing: border-box; min-width: 0; height: 64px; padding: 0; border-radius: 10px; color: #1A1C1F; font: inherit; font-weight: 650; border: 1px solid #7D838B; background: #FFFFFF">Fast</button>
+</div></div>
+<div style="display: flex"><button type="button" style="flex: 1 1 0; min-height: 48px; padding: 0 16px; border-radius: 10px; font: inherit; font-weight: 650; background: #1D4ED8; color: #FFFFFF; border: 2px solid #1D4ED8">Done</button></div>
+</div></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

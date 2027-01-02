@@ -1,0 +1,53 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2027-01-02T17:44:29Z"
+ },
+ "title": "Mystery game: home screen",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Home, ready",
+   "is_interactive": true
+  },
+  "Message-appearing.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "The message appears"
+  },
+  "Settings.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Settings, open"
+  },
+  "Wide.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 1280,
+   "h": 800,
+   "title": "Wide: home",
+   "is_interactive": true,
+   "expand": "fill"
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "Message-appearing.dc.html",
+  "Settings.dc.html",
+  "Wide.dc.html"
+ ],
+ "notes": {},
+ "designSystems": []
+}

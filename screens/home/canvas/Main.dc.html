@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Home</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:#1D4ED8}a:hover{color:#1A1C1F}
+button:focus-visible{outline:3px solid #1A1C1F;outline-offset:2px}
+</style>
+</helmet>
+<div style="position: relative; box-sizing: border-box; overflow: hidden; display: flex; font-family: system-ui, sans-serif; font-size: 16px; line-height: 1.4; color: #1A1C1F; background: #F4F5F6; width: 390px; height: 844px; flex-direction: column">
+<main style="flex: 1 1 0; min-height: 0; box-sizing: border-box; padding: 48px 16px 16px">
+<div style="position: relative; display: flex; flex-direction: column; gap: 16px">
+<h1 style="margin: 0; font-size: 32px">Mystery game</h1>
+<sc-for list="{{ lines }}" as="l" hint-placeholder-count="3"><p style="margin: 0; font-weight: {{ l.weight }}">{{ l.shown }}<span style="opacity: 0">{{ l.rest }}</span></p></sc-for>
+<sc-if value="{{ typing }}" hint-placeholder-val="{{ false }}"><button type="button" aria-label="Show the whole message" onClick="{{ skip }}" style="position: absolute; inset: 0; border: 0; background: transparent"></button></sc-if></div>
+</main>
+<div style="box-sizing: border-box; min-height: 152px; padding: 16px; display: flex; flex-direction: column; justify-content: flex-end; gap: 8px; border-top: 1px solid #CDD1D6; background: #FFFFFF">
+<button type="button" style="flex: none; min-height: 48px; padding: 0 16px; border-radius: 10px; font: inherit; font-weight: 650; background: #1D4ED8; color: #FFFFFF; border: 2px solid #1D4ED8">Play</button>
+<div style="display: flex; gap: 8px"><button type="button" style="flex: 1 1 0; min-height: 48px; padding: 0 16px; border-radius: 10px; font: inherit; font-weight: 650; background: #FFFFFF; color: #1A1C1F; border: 2px solid #7D838B">How to play</button><button type="button" onClick="{{ open }}" style="flex: 1 1 0; min-height: 48px; padding: 0 16px; border-radius: 10px; font: inherit; font-weight: 650; background: #FFFFFF; color: #1A1C1F; border: 2px solid #7D838B">Settings</button></div>
+</div>
+<sc-if value="{{ settings }}" hint-placeholder-val="{{ false }}"><div style="position: absolute; inset: 0; display: flex; align-items: flex-end; background: #1A1C1F99"><div role="dialog" aria-modal="true" aria-label="Settings" style="box-sizing: border-box; width: 100%; border-radius: 16px 16px 0 0; padding: 16px; display: flex; flex-direction: column; gap: 16px; background: #FFFFFF">
+<h2 style="margin: 0; font-size: 22px">Settings</h2>
+<div style="display: flex; flex-direction: column; gap: 8px"><div><h3 style="margin: 0; font-size: 16px; font-weight: 650">Animation</h3><p style="margin: 0; color: #50555C">How fast text appears, here and in a match.</p></div>
+<div role="group" aria-label="Animation" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px">
+<sc-for list="{{ speeds }}" as="s" hint-placeholder-count="4"><sc-if value="{{ s.on }}" hint-placeholder-val="{{ false }}"><button type="button" aria-pressed="true" onClick="{{ s.pick }}" style="position: relative; box-sizing: border-box; min-width: 0; height: 64px; padding: 0; border-radius: 10px; color: #1A1C1F; font: inherit; font-weight: 650; border: 3px solid #1D4ED8; background: #E4ECFD">{{ s.name }}<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" style="position: absolute; top: 4px; right: 4px"><path d="M3 8.5l3.5 3.5L13 5" fill="none" stroke="#1D4ED8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></button></sc-if><sc-if value="{{ s.off }}" hint-placeholder-val="{{ true }}"><button type="button" aria-pressed="false" onClick="{{ s.pick }}" style="position: relative; box-sizing: border-box; min-width: 0; height: 64px; padding: 0; border-radius: 10px; color: #1A1C1F; font: inherit; font-weight: 650; border: 1px solid #7D838B; background: #FFFFFF">{{ s.name }}</button></sc-if></sc-for>
+</div></div>
+<div style="display: flex"><button type="button" onClick="{{ close }}" style="flex: 1 1 0; min-height: 48px; padding: 0 16px; border-radius: 10px; font: inherit; font-weight: 650; background: #1D4ED8; color: #FFFFFF; border: 2px solid #1D4ED8">Done</button></div>
+</div></div>
+</sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+const LINES = ["Welcome. Find the hidden Final Answer Set before the other players do.", "Play starts the complete game.", "New to it? How to play explains each action, and lets you practice one at a time."];
+const TOTAL = LINES.join('').length;
+const LETTER = 24; // milliseconds: motion.letter
+const SPEEDS = [['Off', 0], ['Slow', 2], ['Normal', 1], ['Fast', 0.5]];
+class Component extends DCLogic {
+state = { count: TOTAL, speed: 'Normal', settings: false, changed: false };
+componentDidMount() {
+this.calm = window.matchMedia('(prefers-reduced-motion: reduce)');
+this.onCalm = () => { if (this.calm.matches) { this.stop(); this.setState({ speed: 'Off', count: TOTAL }); } };
+this.calm.addEventListener('change', this.onCalm);
+if (this.calm.matches) this.onCalm(); else this.type('Normal');
+}
+componentWillUnmount() { this.stop(); this.calm.removeEventListener('change', this.onCalm); }
+stop() { clearInterval(this.timer); }
+type(speed) {
+this.stop();
+const wait = LETTER * SPEEDS.find((s) => s[0] === speed)[1];
+if (wait === 0) { this.setState({ count: TOTAL }); return; }
+const start = performance.now();
+this.setState({ count: 0 });
+this.timer = setInterval(() => {
+const count = Math.min(TOTAL, Math.floor((performance.now() - start) / wait));
+this.setState({ count });
+if (count === TOTAL) this.stop();
+}, wait);
+}
+renderVals() {
+const { count, speed, settings, changed } = this.state;
+let left = count;
+const lines = LINES.map((text, i) => {
+const n = Math.max(0, Math.min(text.length, left));
+left -= text.length;
+return { shown: text.slice(0, n), rest: text.slice(n), weight: i === 0 ? 650 : 400 };
+});
+return {
+lines, settings, typing: count < TOTAL,
+skip: () => { this.stop(); this.setState({ count: TOTAL }); },
+open: () => { this.stop(); this.setState({ settings: true, changed: false, count: TOTAL }); },
+close: () => { this.setState({ settings: false }); if (changed) this.type(speed); },
+speeds: SPEEDS.map(([name]) => ({ name, on: name === speed, off: name !== speed, pick: () => this.setState({ speed: name, changed: true }) })),
+};
+}
+}
+</script>
+</body>
+</html>
