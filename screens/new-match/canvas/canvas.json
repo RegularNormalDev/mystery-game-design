@@ -1,0 +1,64 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2027-01-02T18:09:30Z"
+ },
+ "title": "Mystery game: new match screen",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "First settings",
+   "is_interactive": true
+  },
+  "Changed.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Changed settings",
+   "is_interactive": true
+  },
+  "Does-not-fit.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Settings that cannot be played",
+   "is_interactive": true
+  },
+  "Testing.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Scrolled down to Testing",
+   "is_interactive": true
+  },
+  "Wide.dc.html": {
+   "x": 1880,
+   "y": 0,
+   "w": 1280,
+   "h": 800,
+   "title": "Wide: new match",
+   "is_interactive": true,
+   "expand": "fill"
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "Changed.dc.html",
+  "Does-not-fit.dc.html",
+  "Testing.dc.html",
+  "Wide.dc.html"
+ ],
+ "notes": {},
+ "designSystems": []
+}

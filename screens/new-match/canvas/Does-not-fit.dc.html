@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>New match: cannot be played</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:#1D4ED8}a:hover{color:#1A1C1F}
+button:focus-visible,input:focus-visible{outline:3px solid #1A1C1F;outline-offset:2px}
+input::placeholder{color:#50555C;opacity:1}
+input[type=range]{-webkit-appearance:none;appearance:none;display:block;box-sizing:border-box;width:100%;height:48px;margin:0;background-color:transparent;background-repeat:no-repeat;background-position:center;background-size:100% 4px;cursor:pointer}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;box-sizing:border-box;width:24px;height:24px;border:0;border-radius:12px;background:#1D4ED8}
+input[type=range]::-moz-range-thumb{box-sizing:border-box;width:24px;height:24px;border:0;border-radius:12px;background:#1D4ED8}
+</style>
+</helmet>
+<div style="box-sizing: border-box; font-family: system-ui, sans-serif; font-size: 16px; line-height: 1.4; color: #1A1C1F; background: #F4F5F6; width: 390px; height: 844px; overflow: hidden; display: flex; flex-direction: column">
+<div style="padding: 16px 16px 0"><header style="display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center"><button type="button" style="min-width: 48px; min-height: 48px; padding: 0; border: 0; background: none; color: #1D4ED8; font: inherit; font-weight: 650; justify-self: start; display: flex; align-items: center; gap: 4px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16"><path d="M10 3L5 8l5 5" fill="none" stroke="#1D4ED8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Back</button><h1 style="margin: 0; font-size: 22px">New match</h1><sc-if value="{{ changed }}" hint-placeholder-val="{{ false }}"><button type="button" onClick="{{ reset }}" style="min-width: 48px; min-height: 48px; padding: 0; border: 0; background: none; color: #1D4ED8; font: inherit; font-weight: 650; justify-self: end">Reset</button></sc-if></header>
+</div>
+<main ref="{{ box }}" style="flex: 1 1 0; min-height: 0; overflow-y: auto; box-sizing: border-box; padding: 8px 16px 16px; display: flex; flex-direction: column; gap: 16px">
+<section style="display: flex; flex-direction: column"><h2 style="margin: 0; font-size: 13px; font-weight: 650; color: #50555C">Game</h2>
+<sc-for list="{{ game }}" as="r" hint-placeholder-count="3"><div style="padding-top: 4px"><div style="display: flex; justify-content: space-between; gap: 16px"><span>{{ r.label }}</span><span style="font-weight: 650">{{ r.text }}</span></div><input type="range" aria-label="{{ r.label }}" aria-valuetext="{{ r.text }}" min="{{ r.min }}" max="{{ r.max }}" step="1" value="{{ r.value }}" onChange="{{ r.move }}" style="background-image: {{ r.line }}"></div></sc-for>
+</section>
+<section style="display: flex; flex-direction: column"><h2 style="margin: 0; font-size: 13px; font-weight: 650; color: #50555C">You</h2>
+<sc-for list="{{ you }}" as="r" hint-placeholder-count="3"><div style="padding-top: 4px"><div style="display: flex; justify-content: space-between; gap: 16px"><span>{{ r.label }}</span><span style="font-weight: 650">{{ r.text }}</span></div><input type="range" aria-label="{{ r.label }}" aria-valuetext="{{ r.text }}" min="{{ r.min }}" max="{{ r.max }}" step="1" value="{{ r.value }}" onChange="{{ r.move }}" style="background-image: {{ r.line }}"></div></sc-for>
+</section>
+<section style="display: flex; flex-direction: column"><h2 style="margin: 0; font-size: 13px; font-weight: 650; color: #50555C">Testing</h2>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 8px"><label for="seed" style="min-width: 0">Seed<span style="display: block; font-size: 13px; color: #50555C">The same seed and settings play the same game again.</span></label><input id="seed" type="text" inputmode="numeric" placeholder="Random" value="{{ seed }}" onChange="{{ typeSeed }}" style="flex: none; box-sizing: border-box; width: 120px; height: 48px; padding: 0 16px; border: 1px solid #7D838B; border-radius: 10px; background: #FFFFFF; color: #1A1C1F; font: inherit; font-weight: 650"></div>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 16px"><span style="color: #50555C">Last match: {{ last }}</span><button type="button" onClick="{{ useLast }}" style="min-width: 48px; min-height: 48px; padding: 0; border: 0; background: none; color: #1D4ED8; font: inherit; font-weight: 650">Use it</button></div>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 16px"><div style="min-width: 0">Debug<span style="display: block; font-size: 13px; color: #50555C">Writes debug lines for testing, hidden sets included.</span></div><sc-if value="{{ debugOn }}" hint-placeholder-val="{{ false }}"><button type="button" role="switch" aria-checked="true" aria-label="Debug" onClick="{{ flip }}" style="flex: none; min-height: 48px; padding: 0; display: flex; align-items: center; gap: 8px; border: 0; background: none; color: #1A1C1F; font: inherit; font-weight: 650">On<span aria-hidden="true" style="box-sizing: border-box; width: 56px; height: 32px; padding: 2px; display: flex; justify-content: flex-end; border: 2px solid #1D4ED8; border-radius: 16px; background: #1D4ED8"><span style="width: 24px; height: 24px; border-radius: 12px; background: #FFFFFF"></span></span></button></sc-if><sc-if value="{{ debugOff }}" hint-placeholder-val="{{ true }}"><button type="button" role="switch" aria-checked="false" aria-label="Debug" onClick="{{ flip }}" style="flex: none; min-height: 48px; padding: 0; display: flex; align-items: center; gap: 8px; border: 0; background: none; color: #1A1C1F; font: inherit; font-weight: 650">Off<span aria-hidden="true" style="box-sizing: border-box; width: 56px; height: 32px; padding: 2px; display: flex; justify-content: flex-start; border: 2px solid #7D838B; border-radius: 16px; background: #FFFFFF"><span style="width: 24px; height: 24px; border-radius: 12px; background: #7D838B"></span></span></button></sc-if></div>
+</section>
+</main>
+<div style="box-sizing: border-box; min-height: 152px; padding: 16px; display: flex; flex-direction: column; justify-content: flex-end; gap: 8px; border-top: 1px solid #CDD1D6; background: #FFFFFF">
+<p role="status" style="margin: 0; color: #B42318">{{ reason }}</p>
+<sc-if value="{{ fits }}" hint-placeholder-val="{{ true }}"><button type="button" style="min-height: 48px; padding: 0 16px; border-radius: 10px; font: inherit; font-weight: 650; background: #1D4ED8; color: #FFFFFF; border: 2px solid #1D4ED8">Ready</button></sc-if><sc-if value="{{ refused }}" hint-placeholder-val="{{ false }}"><button type="button" disabled="" style="min-height: 48px; padding: 0 16px; border-radius: 10px; font: inherit; font-weight: 650; background: #E6E8EB; color: #50555C; border: 2px solid #E6E8EB">Ready</button></sc-if>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+const START = {"set": 2};
+const SCROLLED = false;
+const FIRST = { items: 10, players: 4, answer: 3, set: 1, position: 0, turn: 0, response: 0, seed: '', debug: false };
+const TIMES = ['Off', '2 minutes', '60 seconds', '30 seconds', '15 seconds']; // from the longest to the shortest
+const LAST_SEED = '48213';
+class Component extends DCLogic {
+state = { ...FIRST, ...START };
+move(name, value) {
+this.setState((s) => {
+const n = { ...s, [name]: value };
+n.position = Math.min(n.position, n.players);
+if (name === 'turn') n.response = Math.max(n.response, n.turn);
+if (name === 'response') n.turn = Math.min(n.turn, n.response);
+return n;
+});
+}
+row(name, label, min, max, text) {
+const value = this.state[name];
+const part = (value - min) / (max - min);
+const end = `calc(12px + (100% - 24px) * ${part})`;
+return { name, label, min, max, value, text, line: `linear-gradient(to right, #1D4ED8 ${end}, #7D838B ${end})`, move: (e) => this.move(name, Number(e.target.value)) };
+}
+renderVals() {
+const s = this.state;
+const needed = s.answer + s.players * s.set;
+const fits = needed <= s.items;
+const bots = s.players - 1;
+return {
+game: [
+this.row('items', 'Global Item Set', 3, 30, `${s.items} items`),
+this.row('players', 'Players', 2, 8, `${s.players}, you and ${bots} ${bots === 1 ? 'bot' : 'bots'}`),
+this.row('answer', 'Final Answer Set', 1, 6, `${s.answer} ${s.answer === 1 ? 'item' : 'items'}`),
+this.row('set', 'Player Set', 1, 14, `${s.set} ${s.set === 1 ? 'item' : 'items'} each`),
+],
+you: [
+this.row('position', 'Position', 0, s.players, s.position === 0 ? 'Random' : `${s.position} of ${s.players}`),
+this.row('turn', 'Turn time', 0, 4, TIMES[s.turn]),
+this.row('response', 'Response time', 0, 4, TIMES[s.response]),
+],
+fits, refused: !fits,
+reason: fits ? '' : `Not enough items for every set: ${needed} needed, ${s.items} chosen.`,
+changed: Object.keys(FIRST).some((k) => s[k] !== FIRST[k]),
+reset: () => this.setState({ ...FIRST }),
+seed: s.seed, last: LAST_SEED,
+typeSeed: (e) => this.setState({ seed: e.target.value.replace(/\D/g, '').replace(/^0+/, '').slice(0, 6) }),
+useLast: () => this.setState({ seed: LAST_SEED }),
+debugOn: s.debug, debugOff: !s.debug,
+flip: () => this.setState({ debug: !s.debug }),
+box: (el) => { if (el && SCROLLED && !this.seen) { this.seen = true; el.scrollTop = el.scrollHeight; } },
+};
+}
+}
+</script>
+</body>
+</html>
