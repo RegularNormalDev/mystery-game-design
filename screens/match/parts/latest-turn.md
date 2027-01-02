@@ -15,4 +15,4 @@ Who did what, and each response in order: "Player 1 guesses 5 6 7", "Player 2 sk
 
 ## Movement
 
-Turns of the others appear line by line, so the person can follow them. A touch shows at once all that has already happened; it never hurries a player. If the person asked their device for less movement, lines appear without animation.
+Turns of the others appear line by line, so the person can follow them. A touch shows at once all that has already happened; it never hurries a player. The speed, or no animation at all, is chosen in [Settings](../../home/screen.md#settings).

@@ -8,7 +8,7 @@ The layout with empty tiles, and "Preparing the match".
 
 ## Cannot start
 
-The reason, and **Try again**.
+The reason, **Try again**, and **Home**, for a reason that trying again does not solve.
 
 <img src="../pictures/Cannot-start.png" width="240" alt="Cannot start">
 
